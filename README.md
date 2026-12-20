@@ -1,33 +1,30 @@
-# Hi, I'm Praneeta! 👋
+# Hi, I'm Praneeta 👋
 
-### MSc Biotechnology Graduate | Aspiring Bioinformatics & Life Sciences Data Analyst
+MSc Biotechnology graduate building a career in bioinformatics and life-sciences data analysis. I'm combining my laboratory background with Python, SQL and sequence analysis, and I share my progress here.
 
-I am a Biotechnology postgraduate with an academic and research background in molecular biology, cancer biology and host–pathogen interactions.
+## Background
+- MSc in Biotechnology, Chandigarh University (2022-2024)
+- BSc in Biotechnology, BJB Autonomous College (2019-2022)
+- Laboratory experience: Molecular biology techniques, Microbiology, Cell culture, SDS-PAGE, Western Blotting, PCR techniques and Immunofluorescence techniques.
 
-I am interested in integrating biological knowledge with computational approaches to explore biological data and scientific research.
-
-### 🔬 Research Background
-- MSc research experience at the National Institute of Animal Biotechnology (NIAB), Hyderabad.
-- Experience in molecular biology, protein analysis and immunofluorescence techniques.
-- Co-author of a Springer book chapter.
-
-### 🧬 Bioinformatics Exposure
-- NCBI BLAST and sequence similarity searches
-- FASTA sequence retrieval
+## Experience with
+- Gene database searching, FASTA sequence retrieval and BLAST searches
 - Primer design
-- Gene database searching and sequence retrieval
+- Graphpad Prism
 
-### 🌱 Currently Developing
-- Python and Biopython
-- SQL and Data Analytics
-- Biological Sequence Analysis
-- Computational Biology
+## Currently developing
+- **Python and Biopython:** working through Python fundamentals, then Pandas and sequence handling with Biopython
+- **SQL and data analytics:** learning to query and summarise datasets
+- **Biological sequence analysis:** GC content, translation, BLAST interpretation
+- **Computational biology:** building towards small, complete analysis projects
 
-### 🎯 Areas of Interest
-- Biotechnology and Molecular Biology
-- Bioinformatics and Computational Biology
-- Life Sciences Data Analytics
-- Scientific Research and Communication
+## Projects (coming soon)
+- DNA sequence analysis project
+- Life-sciences or healthcare data analysis project
 
-### 📌 My Goal
-To combine my biotechnology background with computational and analytical skills to contribute to research and data-driven life-sciences projects.
+## Open to
+Entry-level roles in bioinformatics, life-sciences data analysis, research and scientific writing. Open to remote, hybrid and onsite work, and to relocation.
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/praneeta-panigrahi/
+- Email: praneeta.panigrahi@gmail.com
